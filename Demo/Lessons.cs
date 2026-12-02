@@ -20,6 +20,7 @@ public sealed partial class Lessons : Form
         Work();
         Explorer();
         Gallery();
+        DrawingLab();
     }
 
     private FlowLayoutPanel Page(string title)

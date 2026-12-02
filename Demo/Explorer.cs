@@ -1,5 +1,7 @@
 using System.ComponentModel;
 using System.Reflection;
+using System.Drawing.Drawing2D;
+using System.Drawing.Imaging;
 
 namespace Demo;
 
@@ -15,6 +17,14 @@ public sealed partial class Lessons
                 typeof(Dictionary<string,int>), typeof(HashSet<string>), typeof(Queue<string>),
                 typeof(Stack<string>), typeof(LibraryCore.Part), typeof(LibraryCore.Inventory),
                 typeof(System.Drawing.Color), typeof(System.Drawing.Font), typeof(System.Drawing.Point),
+                typeof(PointF), typeof(SizeF), typeof(Rectangle), typeof(RectangleF),
+                typeof(Graphics), typeof(PaintEventArgs), typeof(MouseEventArgs), typeof(Pen), typeof(Pens),
+                typeof(Brush), typeof(Brushes), typeof(SolidBrush), typeof(LinearGradientBrush),
+                typeof(HatchBrush), typeof(TextureBrush), typeof(GraphicsPath), typeof(Region),
+                typeof(Matrix), typeof(GraphicsState), typeof(SmoothingMode), typeof(DashStyle),
+                typeof(LineCap), typeof(LineJoin), typeof(HatchStyle), typeof(FillMode),
+                typeof(Image), typeof(Bitmap), typeof(Icon), typeof(SystemIcons), typeof(ImageFormat),
+                typeof(StringFormat), typeof(TextRenderer), typeof(LibraryCore.Viewport),
                 typeof(System.Drawing.Size), typeof(Padding), typeof(MessageBox), typeof(Task),
                 typeof(CancellationTokenSource), typeof(System.Data.DataTable), typeof(Enumerable) })
             .Distinct().OrderBy(TypeName).ToArray();

@@ -1,6 +1,6 @@
 # Từ lần bấm đầu tiên đến một màn hình quản lý
 
-[Trang đầu và cách chạy](../README.md) · [Tra cứu 50 đối tượng](Controls.md) · [Đọc mã của 4 bài](../Demo/Lessons.cs)
+[Trang đầu và cách chạy](../README.md) · [Đồ họa 2D](Graphics.md) · [Tra cứu 50 đối tượng](Controls.md) · [Đọc mã của 4 bài](../Demo/Lessons.cs)
 
 Thử dự đoán kết quả trước khi bấm. Mỗi bài có một chỗ dừng để bạn thay đổi mã, chạy lại và kiểm tra dự đoán.
 

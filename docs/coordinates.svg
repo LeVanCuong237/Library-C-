@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" role="img" aria-label="Tâm elip ở 320, 160. Khung rộng 200 cao 120, góc trên trái ở 220, 100.">
+<defs>
+ <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#dbe7ec"/></pattern>
+ <linearGradient id="fill" x2="80%" y2="100%"><stop stop-color="#ddfff6"/><stop offset="1" stop-color="#46c7bd"/></linearGradient>
+</defs>
+<rect width="760" height="430" rx="18" fill="#f6fafb"/>
+<g transform="translate(60 60)" font-family="Arial,sans-serif" font-size="19" fill="#163048">
+ <rect width="640" height="320" fill="url(#grid)" stroke="#adc3cd"/>
+ <path d="M0 315V0H635" fill="none" stroke="#163048" stroke-width="3"/>
+ <path d="M640 0l-14 -6v12z M0 320l-6 -14h12z"/>
+ <text x="-28" y="-17">(0, 0)</text><text x="540" y="-17">X tăng →</text>
+ <text x="-18" y="350">Y tăng ↓</text><text x="542" y="350">(640, 320)</text>
+ <rect x="220" y="100" width="200" height="120" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="6 5"/>
+ <ellipse cx="320" cy="160" rx="100" ry="60" fill="url(#fill)" stroke="#006c68" stroke-width="4"/>
+ <circle cx="220" cy="100" r="5" fill="#b45309"/><text x="118" y="90">(220, 100)</text>
+ <circle cx="320" cy="160" r="5"/><text x="320" y="190" text-anchor="middle">(320, 160)</text>
+ <path d="M220 235v16m0 -8h200m0 -8v16 M436 100h16m-8 0v120m-8 0h16" fill="none" stroke="#163048" stroke-width="2"/>
+ <text x="320" y="270" text-anchor="middle">200</text><text x="455" y="166">120</text>
+</g></svg>

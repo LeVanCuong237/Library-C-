@@ -1,6 +1,6 @@
 # 50 đối tượng Windows Forms
 
-[Trang đầu](../README.md) · [Hướng dẫn và bài tập](Lessons.md) · [Mã chạy](../Demo/Gallery.cs)
+[Trang đầu](../README.md) · [Đồ họa 2D](Graphics.md) · [Hướng dẫn và bài tập](Lessons.md) · [Mã chạy](../Demo/Gallery.cs)
 
 Chọn tab **6 Ví dụ**, chọn một tên rồi bấm **Mở ví dụ**. Đóng cửa sổ con để chọn ví dụ khác. Trong mỗi đoạn dưới, `this` là cửa sổ con, `Text` đứng riêng là tiêu đề cửa sổ và `x` là đối tượng đang học. Các đoạn chạy độc lập trong một phương thức của Form sau khi cửa sổ hiện. Dùng các namespace System.Windows.Forms, System.ComponentModel, System.Drawing và System. Các lời gọi trên Items hoặc Controls thuộc tập hợp con. Mục tương tác chỉ rõ nơi nhận sự kiện hoặc nơi lấy kết quả.
 
