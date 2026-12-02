@@ -2,4 +2,5 @@
   <Project Path="Core/Core.csproj" />
   <Project Path="Demo/Demo.csproj" />
   <Project Path="Tests/Tests.csproj" />
+  <Project Path="Practice/Practice.csproj" />
 </Solution>
