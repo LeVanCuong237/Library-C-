@@ -1,8 +1,8 @@
-# 100 bài luyện C# từ cơ bản đến nâng cao
+# 120 bài luyện C# từ cơ bản đến nâng cao
 
-[Trang đầu](../README.md) · [3 dự án thực hành](Projects.md) · [Cơ chế chấm bài](../Practice/Program.cs)
+[Trang đầu](../README.md) · [4 dự án thực hành](Projects.md) · [Cơ chế chấm bài](../Practice/Program.cs)
 
-Mỗi bài có chữ ký hàm, ví dụ đầu vào và kết quả, lời giải C# có thể mở riêng cùng giải thích ý chính. **229 ca mẫu** dùng chung cho bài làm và đáp án. Các bài trong bộ này độc lập. Bạn có thể bắt đầu thẳng từ [List](practice/04.md) hoặc [đọc ghi tệp](practice/07.md).
+Mỗi bài có chữ ký hàm, ví dụ đầu vào và kết quả, lời giải C# có thể mở riêng cùng giải thích ý chính. **292 ca mẫu** dùng chung cho bài làm và đáp án. Các bài trong bộ này độc lập. Bạn có thể bắt đầu thẳng từ [List](practice/04.md) hoặc [đọc ghi tệp](practice/07.md).
 
 ## Chọn chủ đề
 
@@ -18,6 +18,10 @@ Mỗi bài có chữ ký hàm, ví dụ đầu vào và kết quả, lời giả
 | 071–080 | [Stream, JSON, TSV và tệp nhị phân](practice/08.md) |
 | 081–090 | [Thuật toán nâng cao](practice/09.md) |
 | 091–100 | [Logic game và đồ họa](practice/10.md) |
+| 101–110 | [Đối tượng, đóng gói và đa hình](practice/11.md) |
+| 111–120 | [Sự kiện, JSON và tìm đường](practice/12.md) |
+
+Để học hướng đối tượng, đọc [Robot về đích](Robot.md) song song với bài 101–120.
 
 Nếu mới học, hãy thử **001 → 004 → 011 → 021 → 031 → 033 → 046 → 063 → 075 → 091**. Sau mỗi bài, tự thêm một ví dụ ngoài đề. Với bài nâng cao, viết cách duyệt đơn giản trước rồi tìm chỗ có thể giảm số lần duyệt hoặc lượng bộ nhớ.
 
@@ -33,11 +37,11 @@ Cần .NET 10 SDK. Mở thư mục chứa Library.slnx, chọn **Terminal → Ne
 
 | Lệnh sau `dotnet run --project Practice --` | Tác dụng |
 |---|---|
-| `list` | In 100 đề và mã bài |
+| `list` | In 120 đề và mã bài |
 | `new 063` | Tạo khung bài làm mới, từ chối ghi đè |
 | `check 063` | Chấm đúng hàm bạn viết. Thiếu bài làm sẽ báo lỗi |
 | `sample 063` | Kiểm tra hàm mẫu của bài 063 |
-| `sample all` | Kiểm tra cả 100 lời giải mẫu |
+| `sample all` | Kiểm tra cả 120 lời giải mẫu |
 | `game` | Chơi cờ 3×3 |
 
 **Lưu ý khi làm bài**

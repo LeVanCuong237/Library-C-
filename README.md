@@ -6,8 +6,9 @@ Thư viện học bằng tiếng Việt trên **.NET 10**. Bắt đầu với m�
 
 | Bạn muốn làm gì? | Mở phần này |
 |---|---|
-| Luyện 100 bài, tự viết hàm và chấm theo mã | [Bộ bài tập](docs/Practice.md) · [List](docs/practice/04.md) · [Đọc ghi tệp](docs/practice/07.md) |
-| Làm game và vẽ tranh | [3 dự án nhỏ](docs/Projects.md) |
+| Luyện 120 bài, tự viết hàm và chấm theo mã | [Bộ bài tập](docs/Practice.md) · [List](docs/practice/04.md) · [Đọc ghi tệp](docs/practice/07.md) |
+| Làm game và vẽ tranh | [4 dự án nhỏ](docs/Projects.md) |
+| Học hướng đối tượng qua game | [6 bài học OOP và game Robot về đích](docs/Robot.md) |
 | Học từ đầu, đọc từng dòng và làm bài tập có lời giải | [Giao diện và logic](docs/Lessons.md) |
 | Tìm một control, thuộc tính, phương thức hoặc sự kiện | [Sổ tay 50 đối tượng](docs/Controls.md) |
 | Tìm đúng ví dụ đầu tiên | [Button](docs/Controls.md#button) · [Label](docs/Controls.md#label) · [ListBox](docs/Controls.md#listbox) · [ListView](docs/Controls.md#listview) · [DataGridView](docs/Controls.md#datagridview) |
@@ -29,7 +30,7 @@ dotnet run --project Tests
 dotnet run --project Demo
 ```
 
-Kết quả mong đợi là `PASS • 19/19` và cửa sổ có tám tab. Nếu dùng Visual Studio có hỗ trợ .NET 10 và workload **.NET desktop development**, mở `Library.slnx`, chọn **Demo → Set as Startup Project**, nhấn F5.
+Kết quả mong đợi là `PASS • 19/19` và cửa sổ có chín tab. Nếu dùng Visual Studio có hỗ trợ .NET 10 và workload **.NET desktop development**, mở `Library.slnx`, chọn **Demo → Set as Startup Project**, nhấn F5.
 
 ## Hành trình trong ứng dụng
 
@@ -42,13 +43,14 @@ Kết quả mong đợi là `PASS • 19/19` và cửa sổ có tám tab. Nếu 
 | 5 · Tra cứu API | Chọn Button, tìm Click, bật/tắt kế thừa | [Explorer](Demo/Explorer.cs) |
 | 6 · Ví dụ | Chọn một trong 50 đối tượng, mở cửa sổ riêng | [Gallery](Demo/Gallery.cs) |
 | 7 · Đồ họa 2D | Kéo ngôi sao, đổi kiểu tô, lưu PNG | [Vùng vẽ](Demo/DrawingPaper.cs) · [Thanh công cụ](Demo/DrawingLab.cs) |
-| 8 · Dự án | Bắt vòng tròn và Xưởng pixel | [Hướng dẫn 3 dự án](docs/Projects.md) |
+| 8 · Dự án | Bắt vòng tròn và Xưởng pixel | [Hướng dẫn 4 dự án](docs/Projects.md) |
+| 9 · Robot OOP | Bước, nhảy, hoàn tác, nạp JSON và tìm đường | [Robot về đích](docs/Robot.md) |
 
 **Để theo dõi logic**, đặt breakpoint ở `_count++` hoặc `Inventory.Add`, chạy bằng trình gỡ lỗi, bấm nút, quan sát giá trị biến trước và sau mỗi bước bằng F10. Để thử bài tập, sửa mã, đóng ứng dụng và chạy lại.
 
 ## Phạm vi và cấu trúc
 
-- **Practice** có 100 bài, 229 ca mẫu và game cờ 3×3. Chạy `dotnet run --project Practice -- new 031` để tạo bài làm. Xem [hướng dẫn chấm bài](docs/Practice.md).
+- **Practice** có 120 bài, 292 ca mẫu và game cờ 3×3. Chạy `dotnet run --project Practice -- new 031` để tạo bài làm. Xem [hướng dẫn chấm bài](docs/Practice.md).
 - **Demo** là ứng dụng WinForms cho Windows. Giao diện được tạo bằng mã. Hướng dẫn cũng có ví dụ làm bằng Designer.
 - **Core** là thư viện lớp C# độc lập với giao diện. Kho mẫu chỉ giữ dữ liệu trong bộ nhớ và mất khi thoát.
 - **Tests** là chương trình Console chạy 19 kiểm tra (13 về kho và 6 về tọa độ), không cần framework kiểm thử riêng. Có thể chạy Core và Tests với SDK .NET 10 trên Linux hoặc macOS.

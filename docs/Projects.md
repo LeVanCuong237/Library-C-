@@ -1,8 +1,10 @@
-# Ba dự án nhỏ từ các bài luyện C#
+# Bốn dự án nhỏ từ các bài luyện C#
 
-[100 bài tập](Practice.md) · [Đề 091–100](practice/10.md) · [Logic dùng chung](../Core/GameRules.cs) · [Đồ họa 2D](Graphics.md)
+[120 bài tập](Practice.md) · [Đề 091–100](practice/10.md) · [Logic dùng chung](../Core/GameRules.cs) · [Đồ họa 2D](Graphics.md)
 
-Đầu tiên giải từng hàm trong Practice. Sau đó chạy dự án và đối chiếu với GameRules. Dự án gọi **lời giải mẫu** trong Core. Muốn thử thuật toán của mình trong ứng dụng, sao chép thân hàm đã kiểm tra vào hàm tương ứng của GameRules, giữ nguyên tên và tham số, rồi chạy lại `sample all`.
+Với ba dự án đầu, giải từng hàm trong Practice. Sau đó chạy dự án và đối chiếu với GameRules. Dự án gọi **lời giải mẫu** trong Core. Muốn thử thuật toán của mình trong ứng dụng, sao chép thân hàm đã kiểm tra vào hàm tương ứng của GameRules, giữ nguyên tên và tham số, rồi chạy lại `sample all`.
+
+Dự án thứ tư [Robot về đích](Robot.md) dùng lớp RoverGame và các bài 101–120.
 
 ## 1 · Cờ 3×3 cho hai người
 
@@ -50,3 +52,9 @@ Thử ván hòa bằng 1, 2, 3, 5, 4, 6, 8, 7, 9. Để mở rộng, lưu các b
 **Điểm dễ sai**. Nếu sửa trực tiếp mảng cũ, lịch sử cũng đổi theo vì giữ cùng tham chiếu. Change giữ mảng cũ và nhận bản mới. Flood đánh dấu ô ngay khi thêm vào Queue, vì vậy mỗi ô chỉ được đưa vào một lần. Kiểm tra cột để ô cuối hàng không nối nhầm với ô đầu hàng kế.
 
 **Thử nâng cấp**. Thêm Redo bằng Stack. Khi Undo, đẩy tranh hiện tại vào Stack. Khi vẽ mới, xóa Stack vì nhánh lịch sử cũ không còn phù hợp.
+
+## 4 · Robot về đích
+
+**Hướng đối tượng** · [Sáu bài học và hướng dẫn chơi](Robot.md) · [Logic](../Core/RoverGame.cs) · [Giao diện](../Demo/RoverLab.cs)
+
+Mở **9 Robot OOP**. Thử đưa robot tới ô 12 với 9 năng lượng. Để theo dõi một lần bấm, đặt breakpoint tại TryMove rồi quan sát Changed gọi Render. So sánh nước đi hợp lệ với nước đi có thể dẫn tới chiến thắng. Nút Gợi ý tìm đường ít lượt nhất, còn bài 120 đếm tất cả hành trình thắng.
