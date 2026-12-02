@@ -19,6 +19,7 @@ public sealed partial class Lessons : Form
         Stock();
         Work();
         Explorer();
+        Gallery();
     }
 
     private FlowLayoutPanel Page(string title)
