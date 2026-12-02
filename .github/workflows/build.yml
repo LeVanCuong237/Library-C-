@@ -1,7 +1,7 @@
 name: Build and test
 on:
   push:
-    paths: ["**.cs", "**.csproj", "*.slnx"]
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
