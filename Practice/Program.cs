@@ -35,7 +35,7 @@ internal static partial class Bank
         int.TryParse(args[1], out int number);
         if (!all && !Tasks.ContainsKey(number))
         {
-            Console.Error.WriteLine("Chọn mã bài 001 đến 100.");
+            Console.Error.WriteLine($"Chọn mã bài 001 đến {Tasks.Keys.Max():000}.");
             return 2;
         }
         try

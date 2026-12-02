@@ -16,6 +16,8 @@ public sealed partial class Lessons
             .Concat(new[] { typeof(List<string>), typeof(BindingList<string>), typeof(BindingSource),
                 typeof(Dictionary<string,int>), typeof(HashSet<string>), typeof(Queue<string>),
                 typeof(Stack<string>), typeof(LibraryCore.Part), typeof(LibraryCore.Inventory),
+                typeof(LibraryCore.RoverGame), typeof(LibraryCore.RoverState), typeof(LibraryCore.IMove),
+                typeof(LibraryCore.ForwardMove), typeof(LibraryCore.StepMove), typeof(LibraryCore.JumpMove),
                 typeof(System.Drawing.Color), typeof(System.Drawing.Font), typeof(System.Drawing.Point),
                 typeof(PointF), typeof(SizeF), typeof(Rectangle), typeof(RectangleF),
                 typeof(Graphics), typeof(PaintEventArgs), typeof(MouseEventArgs), typeof(Pen), typeof(Pens),

@@ -22,6 +22,7 @@ public sealed partial class Lessons : Form
         Gallery();
         DrawingLab();
         MiniProjects();
+        RoverLab();
     }
 
     private FlowLayoutPanel Page(string title)
