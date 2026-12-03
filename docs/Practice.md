@@ -1,8 +1,8 @@
-# 140 bài luyện C# từ cơ bản đến nâng cao
+# 160 bài luyện C# từ cơ bản đến nâng cao
 
 [Trang đầu](../README.md) · [4 dự án thực hành](Projects.md) · [Cơ chế chấm bài](../Practice/Program.cs)
 
-Mỗi bài có chữ ký hàm, ví dụ đầu vào và kết quả, lời giải C# có thể mở riêng cùng giải thích ý chính. **392 ca mẫu và 605 ca đối chứng** dùng chung cho bài làm và đáp án. Các bài trong bộ này độc lập. Bạn có thể bắt đầu thẳng từ [List](practice/04.md) hoặc [đọc ghi tệp](practice/07.md).
+Mỗi bài có chữ ký hàm, ví dụ đầu vào và kết quả, lời giải C# có thể mở riêng cùng giải thích ý chính. **492 ca mẫu và 1422 ca đối chứng** dùng chung cho bài làm và đáp án. Các bài trong bộ này độc lập. Bạn có thể bắt đầu thẳng từ [List](practice/04.md) hoặc [đọc ghi tệp](practice/07.md).
 
 ## Chọn chủ đề
 
@@ -22,8 +22,10 @@ Mỗi bài có chữ ký hàm, ví dụ đầu vào và kết quả, lời giả
 | 111–120 | [Sự kiện, JSON và tìm đường](practice/12.md) |
 | 121–130 | [Dãy số, cửa sổ trượt và lập lịch](practice/13.md) |
 | 131–140 | [Quy hoạch động và đồ thị](practice/14.md) |
+| 141–150 | [Unicode và thuật toán chuỗi](practice/15.md) |
+| 151–160 | [Truy vấn trên mảng và cập nhật dữ liệu](practice/16.md) |
 
-Để học logic nâng cao, đọc [Lộ trình, cách chứng minh và gỡ lỗi](Advanced.md) cùng bài 121–140. Bộ chấm sinh thêm 121 ca cho mỗi bài 121, 122, 123, 130 và 131. Tổng cộng 997 ca khi chạy sample all.
+Để học logic nâng cao, đọc [Lộ trình, cách chứng minh và gỡ lỗi](Advanced.md) cùng bài 121–140. Bộ chấm sinh thêm 121 ca cho mỗi bài 121, 122, 123, 130 và 131. Với bài 141–160, học [chuỗi và KMP](Strings.md) hoặc [truy vấn động](Queries.md). Có thêm 217 ca đối chứng cho bài 144 và 120 ca cho từng bài 154, 157, 158, 159, 160. Tổng cộng 1914 ca khi chạy sample all.
 
 Để học hướng đối tượng, đọc [Robot về đích](Robot.md) song song với bài 101–120.
 
@@ -41,11 +43,11 @@ Cần .NET 10 SDK. Mở thư mục chứa Library.slnx, chọn **Terminal → Ne
 
 | Lệnh sau `dotnet run --project Practice --` | Tác dụng |
 |---|---|
-| `list` | In 140 đề và mã bài |
+| `list` | In 160 đề và mã bài |
 | `new 063` | Tạo khung bài làm mới, từ chối ghi đè |
 | `check 063` | Chấm đúng hàm bạn viết. Thiếu bài làm sẽ báo lỗi |
 | `sample 063` | Kiểm tra hàm mẫu của bài 063 |
-| `sample all` | Kiểm tra cả 140 lời giải mẫu |
+| `sample all` | Kiểm tra cả 160 lời giải mẫu |
 | `game` | Chơi cờ 3×3 |
 
 **Lưu ý khi làm bài**

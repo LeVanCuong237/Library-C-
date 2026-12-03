@@ -7,7 +7,8 @@ Thư viện học bằng tiếng Việt trên **.NET 10**. Bắt đầu với m�
 | Bạn muốn làm gì? | Mở phần này |
 |---|---|
 | Luyện logic nâng cao và học cách chứng minh | [Lý thuyết](docs/Advanced.md) · [121–130](docs/practice/13.md) · [131–140](docs/practice/14.md) |
-| Luyện 140 bài, tự viết hàm và chấm theo mã | [Bộ bài tập](docs/Practice.md) · [List](docs/practice/04.md) · [Đọc ghi tệp](docs/practice/07.md) |
+| Luyện chuỗi và truy vấn có cập nhật | [Unicode và KMP · 141–150](docs/Strings.md) · [Fenwick và cây đoạn · 151–160](docs/Queries.md) |
+| Luyện 160 bài, tự viết hàm và chấm theo mã | [Bộ bài tập](docs/Practice.md) · [List](docs/practice/04.md) · [Đọc ghi tệp](docs/practice/07.md) |
 | Làm game và vẽ tranh | [4 dự án nhỏ](docs/Projects.md) |
 | Học hướng đối tượng qua game | [6 bài học OOP và game Robot về đích](docs/Robot.md) |
 | Học từ đầu, đọc từng dòng và làm bài tập có lời giải | [Giao diện và logic](docs/Lessons.md) |
@@ -51,7 +52,7 @@ Kết quả mong đợi là `PASS • 19/19` và cửa sổ có chín tab. Nếu
 
 ## Phạm vi và cấu trúc
 
-- **Practice** có 140 bài, 392 ca mẫu, 605 ca đối chứng và game cờ 3×3. Chạy `dotnet run --project Practice -- new 031` để tạo bài làm. Xem [hướng dẫn chấm bài](docs/Practice.md).
+- **Practice** có 160 bài, 492 ca mẫu, 1422 ca đối chứng và game cờ 3×3. Chạy `dotnet run --project Practice -- new 031` để tạo bài làm. Xem [hướng dẫn chấm bài](docs/Practice.md).
 - **Demo** là ứng dụng WinForms cho Windows. Giao diện được tạo bằng mã. Hướng dẫn cũng có ví dụ làm bằng Designer.
 - **Core** là thư viện lớp C# độc lập với giao diện. Kho mẫu chỉ giữ dữ liệu trong bộ nhớ và mất khi thoát.
 - **Tests** là chương trình Console chạy 19 kiểm tra (13 về kho và 6 về tọa độ), không cần framework kiểm thử riêng. Có thể chạy Core và Tests với SDK .NET 10 trên Linux hoặc macOS.

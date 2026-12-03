@@ -1,6 +1,6 @@
 # Bốn dự án nhỏ từ các bài luyện C#
 
-[140 bài tập](Practice.md) · [Đề 091–100](practice/10.md) · [Logic dùng chung](../Core/GameRules.cs) · [Đồ họa 2D](Graphics.md)
+[160 bài tập](Practice.md) · [Đề 091–100](practice/10.md) · [Logic dùng chung](../Core/GameRules.cs) · [Đồ họa 2D](Graphics.md)
 
 Với ba dự án đầu, giải từng hàm trong Practice. Sau đó chạy dự án và đối chiếu với GameRules. Dự án gọi **lời giải mẫu** trong Core. Muốn thử thuật toán của mình trong ứng dụng, sao chép thân hàm đã kiểm tra vào hàm tương ứng của GameRules, giữ nguyên tên và tham số, rồi chạy lại `sample all`.
 

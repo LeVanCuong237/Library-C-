@@ -1,8 +1,10 @@
 # Logic lập trình nâng cao · Từ đề bài đến chứng minh
 
-[Mục lục 140 bài](Practice.md) · [Bài 121–130](practice/13.md) · [Bài 131–140](practice/14.md)
+[Mục lục 160 bài](Practice.md) · [Bài 121–130](practice/13.md) · [Bài 131–140](practice/14.md)
 
-Bạn đã biết viết vòng lặp. Câu hỏi tiếp theo là **làm sao bỏ bớt những trường hợp phải duyệt mà vẫn chắc chắn tìm đúng đáp án?** Hai mươi bài mới tập trung vào câu hỏi đó.
+Bạn đã biết viết vòng lặp. Câu hỏi tiếp theo là **làm sao bỏ bớt những trường hợp phải duyệt mà vẫn chắc chắn tìm đúng đáp án?** Các bài 121–140 tập trung vào câu hỏi đó.
+
+Học tiếp [Thuật toán chuỗi · 141–150](Strings.md) và [Truy vấn động · 151–160](Queries.md).
 
 ## Lộ trình theo kiến thức
 
