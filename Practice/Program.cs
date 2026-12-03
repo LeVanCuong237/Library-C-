@@ -73,6 +73,7 @@ internal static partial class Bank
                 catch (Exception ex)
                 {
                     failed++;
+                    if (session.LastInput != null) Console.Error.WriteLine("Đầu vào " + session.LastInput);
                     Console.Error.WriteLine($"FAIL {id:000} • ca {session.Cases + 1} • {ex.Message}");
                 }
             }
@@ -89,6 +90,7 @@ internal static partial class Bank
 
 internal sealed class Session(int id, bool student)
 {
+    public string? LastInput { get; private set; }
     public int Cases { get; private set; }
     public T Pick<T>(T sample) where T : Delegate
     {
@@ -110,11 +112,13 @@ internal sealed class Session(int id, bool student)
     internal void Test<T>(object?[] input, T expected, Func<T> run, Action? verify = null)
     {
         string before = Show(input);
+        LastInput = before;
         T actual = run();
         if (Show(input) != before) throw new InvalidOperationException("Nội dung đầu vào bị thay đổi.");
         Equal(expected, actual);
         verify?.Invoke();
         Cases++;
+        LastInput = null;
     }
 
     internal static void InTemp(Action<string> run)
